@@ -18,6 +18,10 @@ This Enhanced District Services mod is a mod for Cities Skylines that allows mor
 * Extracting and Processing Buildings (Industries)
 * Special Factories and Warehouses (Industries)
 
+#### Incompatible Mods
+
+Basically any other mod that tries to limit services to a district, or tries to improve matching of services to demand.
+
 #### Data Serialization
 
 The mod adds some data to the savegame, including local area restrictions, outside connection restrictions, district restrictions, and supply chain links.
