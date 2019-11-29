@@ -29,7 +29,7 @@ The mod adds some data to the savegame, including local area restrictions, outsi
 #### How to use the mod?
 
 * Draw your districts with the base game's Paint District tool.
-* Press Ctrl-D to toggle the tool on/off.
+* Press Ctrl-D to toggle the policy tool on/off.  The policies remain in effect when the policy tool is off.
 * Click on a service building to configure service (and possibly supply chain) policies:
 
 [[https://github.com/chronofanz/EnhancedDistrictServices/blob/master/Images/basic_usage_1.jpg|alt=basic_usage_1]]
