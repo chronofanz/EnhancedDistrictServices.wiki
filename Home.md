@@ -44,7 +44,7 @@ The mod adds some data to the savegame, including local area restrictions, outsi
 3. Supply Chain Out: (Industries only) If specified, then outgoing shipments are restricted to this comma-delimited list of building ids.  Otherwise, this building is free to send shipments to any destination.  However, if "All Local Areas" is selected below, then this constraint is ignored.
 4. All Local Areas: If selected, then Supply Chain Out and District restrictions are ignored, and all local areas are serviceable.
 5. All Outside Connections: (Industries only) If selected, then shipments to outside connections are allowed.
-6. Districts served: The user can additionally select other districts that are serviced by this building.
+6. Districts served: If All Local Areas is not selected, and if Supply Chain Out is not specified, then the districts selected in this dropdown menu will be serviced by this building.
 
 [[https://github.com/chronofanz/EnhancedDistrictServices/blob/master/Images/basic_usage_2.jpg|alt=basic_usage_2]]
 
