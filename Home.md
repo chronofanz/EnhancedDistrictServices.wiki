@@ -14,7 +14,12 @@ This Enhanced District Services mod is a mod for Cities Skylines that allows mor
 * Cemeteries and Crematoriums
 * Landfills and Incinerators
 * Elementary and Secondary Schools
-* Post Offices (Industries, Supply Chain)
+* Road maintenance depot
+* Disaster Response Unit (Natural Disasters)
+* Pumping Service (Natural Disasters)
+* Large and Small Shelter (Natural Disasters)
+* Helicopter Depots (Natural Disasters)
+* Post Offices (Industries)
 * Extracting and Processing Buildings (Industries)
 * Special Factories and Warehouses (Industries)
 
