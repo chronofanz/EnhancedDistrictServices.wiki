@@ -29,6 +29,11 @@ This Enhanced District Services mod is a mod for Cities Skylines that allows mor
 
 Basically any other mod that tries to limit services to a district, or tries to improve matching of services to demand.
 
+* Enhanced Hearse AI
+* Service Vehicle Managers
+* District Service Limit
+* More Effective Transfer Manager
+
 #### Data Serialization
 
 The mod adds some data to the savegame, including local area restrictions, outside connection restrictions, the supply reserve, district restrictions, and supply chain links.
