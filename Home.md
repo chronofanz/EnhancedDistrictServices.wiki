@@ -78,7 +78,22 @@ To setup this one way shipment, simply restrict Warehouse A's supply chain in fi
 
 #### Prepositioning raw materials for special factories
 
+[[https://github.com/chronofanz/EnhancedDistrictServices/blob/master/Images/preposition.jpg|alt=preposition]]
+
 We can situate warehouses near special factories, to preposition materials nearby the factory to ensure the special factory will never run out of materials.  I recommend simply setting a district restriction on the warehouses to serve nearby factories, but there is also an option to restrict the warehouses to serve a particular factory.
+
+[[https://github.com/chronofanz/EnhancedDistrictServices/blob/master/Images/sneaker_factory_1.jpg|alt=sneaker_factory_1]]
+
+For special factories that combine multiple materials, we can set an option to restrict input for a subset of the required materials.
+
+[[https://github.com/chronofanz/EnhancedDistrictServices/blob/master/Images/sneaker_factory_2.jpg|alt=sneaker_factory_2]]
+
+For example, we have restricted input to nearby warehouses for this sneaker factory for materials = Paper, Petroleum, Plastics.
+
+[[https://github.com/chronofanz/EnhancedDistrictServices/blob/master/Images/sneaker_factory_3.jpg|alt=sneaker_factory_3]]
+
+But we allow crops (grain) to come in from this silo, which has been configured to serve all buildings within this district.
+
 
 #### TODOs
 
