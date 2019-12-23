@@ -4,7 +4,8 @@ This Enhanced District Services mod is a mod for Cities Skylines that allows mor
 
 * Allow users to allow services to serve multiple districts, including specific Campus, Park, and Industrial districts, including or excluding their home district.
 * (Industries only) Allow users to restrict shipments between specific buildings as identified by their building ids.
-* (Industries only) Allow users to restrict shipments to outside connections.
+* (Industries only) Allow users to restrict incoming shipments from specified districts.
+* (Industries only) Allow users to restrict incoming shipments from or outgoing shipments to outside connections.
 * (Industries only) Allow users to control the amount of traffic from outside connections.
 * (Industries only) Allow users to reserve a percentage of goods to serve the user-specified districts or buildings.  Excess goods are sold to buildings in other districts or outside connections.
 
@@ -21,6 +22,7 @@ This Enhanced District Services mod is a mod for Cities Skylines that allows mor
 * Pumping Service (Natural Disasters)
 * Large and Small Shelter (Natural Disasters)
 * Helicopter Depots (Natural Disasters)
+* Park Maintenance Building (Parklife)
 * Post Offices (Industries)
 * Extracting and Processing Buildings (Industries)
 * Special Factories and Warehouses (Industries)
