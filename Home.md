@@ -1,5 +1,3 @@
-## Introduction
-
 This Enhanced District Services mod is a mod for Cities Skylines that allows more granular control of services and supply chains.  Previous other mods including the Enhanced Hearse AI, Service Vehicle Managers, and District Service Limit have enabled users to restrict local services to their home district, to prevent these services from servicing far away districts. This Enhanced District Services mod extends this functionality in the following ways:
 
 * Allow users to allow services to serve multiple districts, including specific Campus, Park, and Industrial districts, including or excluding their home district.
