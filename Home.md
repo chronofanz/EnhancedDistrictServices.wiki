@@ -38,20 +38,50 @@ Basically any other mod that tries to limit services to a district, or tries to 
 
 There are plenty of great and compatible mods, but in particular I will also recommend users use the Optimised Outside Connections 2.0 to deal with cargo trains clogging up the railways.
 
-#### How to use the mod?
+## How to use the mod?
 
 * Draw your districts with the base game's Paint District tool.
 * Press Ctrl-D to toggle the policy tool on/off.  (Users can override the hotkey in the mod settings.)  The policies remain in effect when the policy tool is off.
-* Click on a service building to configure service (and possibly supply chain) policies:
+* Click on a service or supply chain building to configure policies.
+
+#### Services Building
 
 [[https://github.com/chronofanz/EnhancedDistrictServices/blob/master/Images/basic_usage_1.jpg|alt=basic_usage_1]]
 
-1. BuildingId: The unique id of the building.  You can also enter a valid building id to select that building's policies.
-2. All Local Areas: If selected, all local areas are serviceable and Supply Chain Out and District restrictions are ignored.
-3. All Outside Connections: (Industries only) If selected, then shipments to outside connections are allowed.
-4. Supply Reserve: (Industries only) Default 100.  Specifies the percentage of goods reserved to serve specified supply chain out and districts restrictions.  Excess goods is sold to other districts or outside connections.
-5. Supply Chain In: (Industries only) If specified, then incoming shipments are restricted to this comma-delimited list of building ids.  Otherwise, this building is free to receive shipments from any source.
-6. Supply Chain Out: (Industries only) If specified, then outgoing shipments are restricted to this comma-delimited list of building ids.  If All Local Areas is selected, this policy is ignored.  If not specified, then District restrictions are applied instead.
-7. Districts served: The districts selected in this dropdown menu will be serviced by this building, provided that All Local Areas and Supply Chain Out is not specified.
+* BuildingId: The unique id of the building.  You can also enter a valid building id to select that building's policies.
+* Outgoing Tab
+  * All Local Areas: If selected, all local areas are serviceable.  If not selected, then the districts served dropdown menu appears.
+  * Districts Served: Allow users to select one or more districts to be serviced.
 
 [[https://github.com/chronofanz/EnhancedDistrictServices/blob/master/Images/basic_usage_2.jpg|alt=basic_usage_2]]
+
+* Global Tab
+  * Outside Connection Intensity: Global setting that controls how much trade takes place with outside connections.  Note that this is a separate setting from a similar control in the Optimised Outside Connections 2.0 mod.
+
+#### Supply Chain Building
+
+[[https://github.com/chronofanz/EnhancedDistrictServices/blob/master/Images/basic_usage_3.jpg|alt=basic_usage_3]]
+
+* BuildingId: The unique id of the building.  You can also enter a valid building id to select that building's policies.
+* Outgoing Tab
+  * All Local Areas: If selected, all local areas are serviceable.  If not selected, then the districts served dropdown menu appears.
+  * All Outside Connections: If selected, then shipments to outside connections are allowed.
+  * Supply Reserve: Default 100.  Specifies the percentage of goods reserved for specified supply chain and district policies.  Excess goods is sold to other districts or outside connections.
+  * Supply Chain: If specified, then the listed buildings are serviceable by this building.
+  * Districts Served: Allow users to select one or more districts to be serviced.
+Note that, unlike previous version of the mod, a supply chain building will service both the buildings specified in the Supply Chain setting AND the districts selected.
+
+[[https://github.com/chronofanz/EnhancedDistrictServices/blob/master/Images/basic_usage_4.jpg|alt=basic_usage_4]]
+
+* Incoming Tab
+  * All Local Areas: If selected, shipments from all local areas are accepted.  If not selected, then the districts served dropdown menu appears.
+  * All Outside Connections: If selected, then shipments from outside connections are allowed.
+  * Supply Chain: If specified, then shipments from the listed buildings are allowed.
+  * Districts Served: Allow shipments from one or more districts to be serviced.
+Note that this is new set of policies that allow users to control where shipments may be accepted from.  A recommended policy for the Industries DLC buildings is simply to restrict shipments from their home industrial district.
+
+[[https://github.com/chronofanz/EnhancedDistrictServices/blob/master/Images/basic_usage_5.jpg|alt=basic_usage_5]]
+
+* Global Tab
+  * Outside Connection Intensity: Global setting that controls how much trade takes place with outside connections.  Note that this is a separate setting from a similar control in the Optimised Outside Connections 2.0 mod.
+
