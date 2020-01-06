@@ -42,6 +42,7 @@ There are plenty of great and compatible mods, but in particular I will also rec
 
 * Draw your districts with the base game's Paint District tool.
 * Press Ctrl-D to toggle the policy tool on/off.  (Users can override the hotkey in the mod settings.)  The policies remain in effect when the policy tool is off.
+* Right-click and drag the EDS button to a more convenient location.
 * Click on a service or supply chain building to configure policies.
 
 #### Services Building
