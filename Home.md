@@ -6,7 +6,7 @@ This Enhanced District Services mod is a mod for Cities Skylines that allows mor
 * (Industries only) Allow users to restrict incoming shipments from or outgoing shipments to outside connections.
 * (Industries only) Allow users to control the amount of traffic from outside connections.
 * (Industries only) Allow users to reserve a percentage of goods to serve the user-specified districts or buildings.  Excess goods are sold to buildings in other districts or outside connections.
-* Allow users to restrict vehicle models used by service and supply chain buildings.
+* Allow users to restrict vehicle models used by service and supply chain buildings.  (Use Improved Public Transport 2 to customize transport lines.)
 
 #### Buildings supported by this mod
 
